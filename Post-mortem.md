@@ -1,9 +1,12 @@
 #Rapport, post-mortem
 
 ##LinkedList
+
 ##Inledning
+
 Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
 Vad är det för något du ska utveckla, berätta om din inspiration och ideer.
+
 ##Bakgrund
 * Här beskriver du den teknik du har använt och motiverar detta.
 * Berätta om ditt planeringsarbete.
